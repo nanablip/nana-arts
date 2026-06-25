@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 16px;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background-color: #fffaf3;
+    color: #3a3a3a;
+}
+
+h1 {
+    color: #7D5BA6;
+    font-family: cursive;
+    text-align: center;
+    line-height: 1.2;
+    background: linear-gradient(90deg, #EC9192 0%, #DFBE99 100%);
+    margin: 0;
+    padding: 24px 16px;
+}
+
+h2 {
+    color: plum;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin: 16px auto;
+    max-width: 760px;
+}
+
+p,
+ul,
+section {
+    max-width: 760px;
+    margin: 0 auto 20px;
+}
+
+p {
+    font-size: 1rem;
+    text-align: center;
+}
+
+a {
+    color: #3a3a3a;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+nav.menu-atalhos {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.botao-retangular {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 180px;
+    height: 60px;
+    background-color: lightgoldenrodyellow;
+    text-align: center;
+    border-radius: 12px;
+    color: #3a3a3a;
+    font-weight: 600;
+    padding: 0 12px;
+}
+
+.botao-retangular:nth-child(2) {
+    background-color: #f4d2a7;
+}
+
+.botao-retangular:nth-child(3) {
+    background-color: #d4b4e7;
+}
+
+section h3,
+section h4 {
+    text-align: center;
+    margin: 16px 0 8px;
+}
+
+h4 {
+    font-size: 1rem;
+    color: #3a3a3a;
+}
+
+ul {
+    list-style: none;
+    padding-left: 25px;
+    margin-top: 5px;
+    line-height: 1.8;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+ul li span {
+    margin-right: 8px;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 0 12px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+        padding: 20px 12px;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    p,
+    ul,
+    section {
+        margin: 0 auto 18px;
+    }
+
+    nav.menu-atalhos {
+        gap: 12px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .botao-retangular {
+        width: 100% !important;
+        max-width: 100%;
+        min-width: auto;
+        height: auto;
+        line-height: normal;
+        padding: 14px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    h2 {
+        font-size: 1rem;
+    }
+
+    p {
+        font-size: 0.98rem;
+    }
+
+    section h3,
+    section h4 {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
