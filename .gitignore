@@ -1,0 +1,9 @@
+# Ignorar arquivos e pastas do VS Code e da instalação local do Git
+Git/
+extensions/
+cli/
+argv.json
+
+# Ignorar arquivos temporários
+*.log
+*.tmp
